@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Spotlight-style background (used in About/Sections) */
+@layer utilities {
+  .bg-spotlight {
+    background: radial-gradient(
+        circle at 50% 35%,
+        rgba(255, 255, 255, 0.03),
+        rgba(0, 0, 0, 0.9) 45%
+      ),
+      radial-gradient(circle at 50% 75%, rgba(0, 0, 0, 0.85), #000 60%);
+  }
+}
